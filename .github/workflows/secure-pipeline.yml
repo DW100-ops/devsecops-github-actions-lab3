@@ -128,7 +128,7 @@ jobs:
           docker build -t secure-api:${{ github.sha }} .
 
       - name: Scan Docker image
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@master
         with:
           scan-type: image
           image-ref: secure-api:${{ github.sha }}
