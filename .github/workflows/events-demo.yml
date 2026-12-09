@@ -1,4 +1,4 @@
-﻿name: Events Demo
+name: Events Demo
 
 on:
   push:
